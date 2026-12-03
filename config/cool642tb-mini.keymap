@@ -99,10 +99,10 @@
 
         Move {
             bindings = <
-&kp C_BRIGHTNESS_DEC  &kp C_BRIGHTNESS_INC  &trans      &trans  &trans                           &kp RC(LEFT_ARROW)  &kp LC(DOWN_ARROW)  &kp RC(UP_ARROW)  &kp RC(RIGHT_ARROW)  &trans
-&kp C_VOLUME_DOWN     &kp C_VOLUME_UP       &kp K_MUTE  &trans  &trans  &trans      &kp HOME     &kp LEFT_ARROW      &kp DOWN            &kp UP_ARROW      &kp RIGHT            &kp END
-&kp LEFT_SHIFT        &trans                &trans      &trans  &trans  &trans      &trans       &trans              &trans              &trans            &trans               &kp RIGHT_SHIFT
-&trans                &trans                &trans      &trans  &trans  &trans      &kp LG(TAB)  &kp RIGHT_COMMAND                                                              &kp RS(LEFT_COMMAND)
+&kp C_BRIGHTNESS_DEC  &kp C_BRIGHTNESS_INC  &trans      &trans  &trans                        &kp RC(LEFT_ARROW)  &kp LC(DOWN_ARROW)  &kp RC(UP_ARROW)  &kp RC(RIGHT_ARROW)  &trans
+&kp C_VOLUME_DOWN     &kp C_VOLUME_UP       &kp K_MUTE  &trans  &trans  &trans      &kp HOME  &kp LEFT_ARROW      &kp DOWN            &kp UP_ARROW      &kp RIGHT            &kp END
+&kp LEFT_SHIFT        &trans                &trans      &trans  &trans  &trans      &trans    &trans              &trans              &trans            &trans               &kp RIGHT_SHIFT
+&trans                &trans                &trans      &trans  &trans  &trans      &trans    &kp RIGHT_COMMAND                                                              &kp RS(LEFT_COMMAND)
             >;
 
             sensor-bindings = <&inc_dec_kp LC(PAGE_UP) LC(PAGE_DOWN)>;
