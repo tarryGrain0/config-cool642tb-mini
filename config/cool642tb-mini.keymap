@@ -82,7 +82,7 @@
         Symbol {
             bindings = <
 &kp EXCLAMATION  &kp AT_SIGN  &kp HASH  &kp DOLLAR  &kp PERCENT                                        &kp CARET             &kp AMPERSAND  &kp ASTERISK      &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS
-&trans           &trans       &trans    &trans      &trans       &trans                    &kp GRAVE   &kp NON_US_BACKSLASH  &kp EQUAL      &kp LEFT_BRACKET  &kp RIGHT_BRACKET     &kp MINUS
+&trans           &trans       &trans    &trans      &trans       &trans                    &kp GRAVE   &kp BACKSLASH  &kp EQUAL      &kp LEFT_BRACKET  &kp RIGHT_BRACKET     &kp MINUS
 &kp LEFT_SHIFT   &trans       &trans    &trans      &trans       &kp RG(RS(NUMBER_5))      &kp ESCAPE  &trans                &trans         &trans            &kp SEMICOLON         &kp SQT
 &trans           &trans       &trans    &trans      &trans       &mo 5                     &trans      &trans                                                                       &trans
             >;
